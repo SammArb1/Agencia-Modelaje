@@ -1,0 +1,4 @@
+MOD001;100100100;Laura Sofia Montoya;Pasarela;175;true;300555
+MOD002;200200200;Sebastian Arbelaez;Fitness;182;false;314999
+MOD003;300300300;Camila Cardenas;Comercial;168;true;310456
+001;2131;Samm;Pasarela;175;true;2121

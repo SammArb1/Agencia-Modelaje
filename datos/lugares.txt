@@ -1,0 +1,2 @@
+Medellin;Plaza Mayor;Calle 41 #55-80;500;Pabellón de Eventos
+Bogota;Teatro Mayor;Avenida 15;1000;Auditorio

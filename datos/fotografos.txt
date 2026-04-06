@@ -1,0 +1,2 @@
+Carlos Diaz;Fotografía de Producto;5;987654321;301111222
+Maria Fernanda Pelaez;Alta Costura;10;123456789;302333444
